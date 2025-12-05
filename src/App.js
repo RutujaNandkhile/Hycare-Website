@@ -7,6 +7,7 @@ import ServicesData from './ServicesData';
 import Footer from './Footer';
 import Cnc from './Cnc';
 import Contact from './Contact';
+import ServicesCard from './ServicesCard';
 
 function App() {
   return (

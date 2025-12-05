@@ -55,7 +55,7 @@
   color: #ffb3ff;
 }
 
-/* LINKS */
+/* QUICK LINKS */
 .footer-col ul {
   list-style: none;
   padding: 0;
@@ -66,14 +66,26 @@
 }
 
 .footer-col ul li a {
-  color: #dcdcdc;
+  color: #00fff7; /* new color for links */
   text-decoration: none;
   transition: 0.3s;
 }
 
 .footer-col ul li a:hover {
-  color: #ff00c8;
+  color: #ffea00; /* hover color */
   padding-left: 5px;
+}
+
+/* CONTACT LINKS */
+.footer-col p a {
+  color: #00fff7; /* email/phone link color */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col p a:hover {
+  color: #ff6fff; /* hover color */
+  text-decoration: underline;
 }
 
 /* SOCIAL ICONS */
